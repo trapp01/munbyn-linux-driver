@@ -25,7 +25,7 @@ This is an early release.
 |---|---|
 | Output compared with Munbyn's macOS driver, 203 dpi | Byte-identical for the same page, across all four rotations, gap, black-mark and continuous media, and darkness, speed and offset changes |
 | Installed and printed through CUPS on Ubuntu 24.04, amd64 and arm64 | Passes on every commit ([test/smoke.sh](test/smoke.sh)) |
-| Printed on a real printer from Linux | Not yet reported |
+| Printed on a real printer from Linux | ITPP941B on Linux Mint 22.3 (amd64), 4 x 6 in labels, from `lp` and from Firefox |
 | 300 dpi model | Untested. The size maths was read from Munbyn's 300 dpi driver; its output has not been compared |
 
 If you print with it, please [open an issue](https://github.com/trapp01/munbyn-linux-driver/issues/new/choose)
@@ -52,6 +52,9 @@ wget https://github.com/trapp01/munbyn-linux-driver/releases/latest/download/mun
 sudo apt install ./munbyn-itpp941_amd64.deb
 ```
 
+apt may end with a line starting `N: Download is performed unsandboxed as root`. That is a
+notice about where the file was read from, and the install has still completed.
+
 On any other distro, build it. You need a C compiler, `make` and the CUPS
 development files (`cups-devel` on Fedora, `libcups` on Arch):
 
@@ -66,18 +69,22 @@ sudo make install
 Plug the printer in, switch it on, and find its address:
 
 ```sh
-lpinfo -v | grep -i usb
+sudo lpinfo -v | grep -i usb
 ```
 
-Add it with that address, which starts with `usb://`:
+That prints a line such as `direct usb://Munbyn/ITPP941?serial=941B0000000000`. Add the printer
+with your own `usb://` address in place of the one below:
 
 ```sh
-sudo lpadmin -p Munbyn -E -v "usb://..." -P /usr/share/cups/model/munbyn-itpp941.ppd
+sudo lpadmin -p Munbyn -E -v "usb://Munbyn/ITPP941?serial=941B0000000000" -P /usr/share/cups/model/munbyn-itpp941.ppd
 ```
 
-Print a label:
+`lpadmin` warns that printer drivers are deprecated; the printer is still added.
+
+Print the test label from this repo, a black block with a few bars:
 
 ```sh
+wget https://raw.githubusercontent.com/trapp01/munbyn-linux-driver/main/test/label.pdf
 lp -d Munbyn label.pdf
 ```
 
