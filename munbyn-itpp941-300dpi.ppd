@@ -1,0 +1,422 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "MUNBY943.PPD"
+*Manufacturer: "Munbyn"
+*Product: "(Munbyn ITPP941 300DPI)"
+*ModelName: "Munbyn ITPP941 300DPI"
+*ShortNickName: "Munbyn ITPP941 300DPI"
+*NickName: "Munbyn ITPP941 Label Printer (300 dpi)"
+*1284DeviceID: "MFG:Munbyn;MDL:ITPP941;"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*cupsVersion: 1.2
+*cupsManualCopies: True
+*cupsFilter: "application/vnd.cups-raster 0 rastertomunbyn"
+
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: w283h425
+*PageSize w283h340/100mmx120mm: "<</PageSize[283 340]/ImagingBBox null>>setpagedevice"
+*PageSize w283h481/100mmx170mm: "<</PageSize[283 481]/ImagingBBox null>>setpagedevice"
+*PageSize w283h510/100mmx180mm: "<</PageSize[283 510]/ImagingBBox null>>setpagedevice"
+*PageSize w283h566/100mmx200mm: "<</PageSize[283 566]/ImagingBBox null>>setpagedevice"
+*PageSize w283h708/100mmx250mm: "<</PageSize[283 708]/ImagingBBox null>>setpagedevice"
+*PageSize w88h14/1.25x0.25": "<</PageSize[88 14]/ImagingBBox null>>setpagedevice"
+*PageSize w88h159/1.25x2.25": "<</PageSize[88 159]/ImagingBBox null>>setpagedevice"
+*PageSize w105h14/1.50x0.25": "<</PageSize[105 14]/ImagingBBox null>>setpagedevice"
+*PageSize w105h34/1.50x0.50": "<</PageSize[105 34]/ImagingBBox null>>setpagedevice"
+*PageSize w105h68/1.50x1.00": "<</PageSize[105 68]/ImagingBBox null>>setpagedevice"
+*PageSize w105h142/1.50x2.00": "<</PageSize[105 142]/ImagingBBox null>>setpagedevice"
+*PageSize w142h23/2.00x0.37": "<</PageSize[142 23]/ImagingBBox null>>setpagedevice"
+*PageSize w142h34/2.00x0.50": "<</PageSize[142 34]/ImagingBBox null>>setpagedevice"
+*PageSize w142h68/2.00x1.00": "<</PageSize[142 68]/ImagingBBox null>>setpagedevice"
+*PageSize w142h88/2.00x1.25": "<</PageSize[142 88]/ImagingBBox null>>setpagedevice"
+*PageSize w142h142/2.00x2.00": "<</PageSize[142 142]/ImagingBBox null>>setpagedevice"
+*PageSize w142h283/2.00x4.00": "<</PageSize[142 283]/ImagingBBox null>>setpagedevice"
+*PageSize w142h391/2.00x5.50": "<</PageSize[142 391]/ImagingBBox null>>setpagedevice"
+*PageSize w159h34/2.25x0.50": "<</PageSize[159 34]/ImagingBBox null>>setpagedevice"
+*PageSize w159h88/2.25x1.25": "<</PageSize[159 88]/ImagingBBox null>>setpagedevice"
+*PageSize w159h283/2.25x4.00": "<</PageSize[159 283]/ImagingBBox null>>setpagedevice"
+*PageSize w159h391/2.25x5.50": "<</PageSize[159 391]/ImagingBBox null>>setpagedevice"
+*PageSize w167h391/2.38x5.50": "<</PageSize[167 391]/ImagingBBox null>>setpagedevice"
+*PageSize w178h68/2.50x1.00": "<</PageSize[178 68]/ImagingBBox null>>setpagedevice"
+*PageSize w178h142/2.50x2.00": "<</PageSize[178 142]/ImagingBBox null>>setpagedevice"
+*PageSize w195h88/2.75x1.25": "<</PageSize[195 88]/ImagingBBox null>>setpagedevice"
+*PageSize w212h68/3.00x1.00": "<</PageSize[212 68]/ImagingBBox null>>setpagedevice"
+*PageSize w212h88/3.00x1.25": "<</PageSize[212 88]/ImagingBBox null>>setpagedevice"
+*PageSize w212h142/3.00x2.00": "<</PageSize[212 142]/ImagingBBox null>>setpagedevice"
+*PageSize w212h212/3.00x3.00": "<</PageSize[212 212]/ImagingBBox null>>setpagedevice"
+*PageSize w212h354/3.00x5.00": "<</PageSize[212 354]/ImagingBBox null>>setpagedevice"
+*PageSize w232h142/3.25x2.00": "<</PageSize[232 142]/ImagingBBox null>>setpagedevice"
+*PageSize w232h354/3.25x5.00": "<</PageSize[232 354]/ImagingBBox null>>setpagedevice"
+*PageSize w232h391/3.25x5.50": "<</PageSize[232 391]/ImagingBBox null>>setpagedevice"
+*PageSize w232h413/3.25x5.83": "<</PageSize[232 413]/ImagingBBox null>>setpagedevice"
+*PageSize w232h558/3.25x7.83": "<</PageSize[232 558]/ImagingBBox null>>setpagedevice"
+*PageSize w249h68/3.50x1.00": "<</PageSize[249 68]/ImagingBBox null>>setpagedevice"
+*PageSize w283h68/4.00x1.00": "<</PageSize[283 68]/ImagingBBox null>>setpagedevice"
+*PageSize w283h142/4.00x2.00": "<</PageSize[283 142]/ImagingBBox null>>setpagedevice"
+*PageSize w283h178/4.00x2.50": "<</PageSize[283 178]/ImagingBBox null>>setpagedevice"
+*PageSize w283h212/4.00x3.00": "<</PageSize[283 212]/ImagingBBox null>>setpagedevice"
+*PageSize w283h283/4.00x4.00": "<</PageSize[283 283]/ImagingBBox null>>setpagedevice"
+*PageSize w283h354/4.00x5.00": "<</PageSize[283 354]/ImagingBBox null>>setpagedevice"
+*PageSize w283h425/4.00x6.00": "<</PageSize[283 425]/ImagingBBox null>>setpagedevice"
+*PageSize w283h461/4.00x6.50": "<</PageSize[283 461]/ImagingBBox null>>setpagedevice"
+*PageSize w283h928/4.00x13.00": "<</PageSize[283 928]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: w283h425
+*PageRegion w283h340/100mmx120mm: "<</PageSize[283 340]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h481/100mmx170mm: "<</PageSize[283 481]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h510/100mmx180mm: "<</PageSize[283 510]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h566/100mmx200mm: "<</PageSize[283 566]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h708/100mmx250mm: "<</PageSize[283 708]/ImagingBBox null>>setpagedevice"
+*PageRegion w88h14/1.25x0.25": "<</PageSize[88 14]/ImagingBBox null>>setpagedevice"
+*PageRegion w88h159/1.25x2.25": "<</PageSize[88 159]/ImagingBBox null>>setpagedevice"
+*PageRegion w105h14/1.50x0.25": "<</PageSize[105 14]/ImagingBBox null>>setpagedevice"
+*PageRegion w105h34/1.50x0.50": "<</PageSize[105 34]/ImagingBBox null>>setpagedevice"
+*PageRegion w105h68/1.50x1.00": "<</PageSize[105 68]/ImagingBBox null>>setpagedevice"
+*PageRegion w105h142/1.50x2.00": "<</PageSize[105 142]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h23/2.00x0.37": "<</PageSize[142 23]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h34/2.00x0.50": "<</PageSize[142 34]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h68/2.00x1.00": "<</PageSize[142 68]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h88/2.00x1.25": "<</PageSize[142 88]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h142/2.00x2.00": "<</PageSize[142 142]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h283/2.00x4.00": "<</PageSize[142 283]/ImagingBBox null>>setpagedevice"
+*PageRegion w142h391/2.00x5.50": "<</PageSize[142 391]/ImagingBBox null>>setpagedevice"
+*PageRegion w159h34/2.25x0.50": "<</PageSize[159 34]/ImagingBBox null>>setpagedevice"
+*PageRegion w159h88/2.25x1.25": "<</PageSize[159 88]/ImagingBBox null>>setpagedevice"
+*PageRegion w159h283/2.25x4.00": "<</PageSize[159 283]/ImagingBBox null>>setpagedevice"
+*PageRegion w159h391/2.25x5.50": "<</PageSize[159 391]/ImagingBBox null>>setpagedevice"
+*PageRegion w167h391/2.38x5.50": "<</PageSize[167 391]/ImagingBBox null>>setpagedevice"
+*PageRegion w178h68/2.50x1.00": "<</PageSize[178 68]/ImagingBBox null>>setpagedevice"
+*PageRegion w178h142/2.50x2.00": "<</PageSize[178 142]/ImagingBBox null>>setpagedevice"
+*PageRegion w195h88/2.75x1.25": "<</PageSize[195 88]/ImagingBBox null>>setpagedevice"
+*PageRegion w212h68/3.00x1.00": "<</PageSize[212 68]/ImagingBBox null>>setpagedevice"
+*PageRegion w212h88/3.00x1.25": "<</PageSize[212 88]/ImagingBBox null>>setpagedevice"
+*PageRegion w212h142/3.00x2.00": "<</PageSize[212 142]/ImagingBBox null>>setpagedevice"
+*PageRegion w212h212/3.00x3.00": "<</PageSize[212 212]/ImagingBBox null>>setpagedevice"
+*PageRegion w212h354/3.00x5.00": "<</PageSize[212 354]/ImagingBBox null>>setpagedevice"
+*PageRegion w232h142/3.25x2.00": "<</PageSize[232 142]/ImagingBBox null>>setpagedevice"
+*PageRegion w232h354/3.25x5.00": "<</PageSize[232 354]/ImagingBBox null>>setpagedevice"
+*PageRegion w232h391/3.25x5.50": "<</PageSize[232 391]/ImagingBBox null>>setpagedevice"
+*PageRegion w232h413/3.25x5.83": "<</PageSize[232 413]/ImagingBBox null>>setpagedevice"
+*PageRegion w232h558/3.25x7.83": "<</PageSize[232 558]/ImagingBBox null>>setpagedevice"
+*PageRegion w249h68/3.50x1.00": "<</PageSize[249 68]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h68/4.00x1.00": "<</PageSize[283 68]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h142/4.00x2.00": "<</PageSize[283 142]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h178/4.00x2.50": "<</PageSize[283 178]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h212/4.00x3.00": "<</PageSize[283 212]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h283/4.00x4.00": "<</PageSize[283 283]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h354/4.00x5.00": "<</PageSize[283 354]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h425/4.00x6.00": "<</PageSize[283 425]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h461/4.00x6.50": "<</PageSize[283 461]/ImagingBBox null>>setpagedevice"
+*PageRegion w283h928/4.00x13.00": "<</PageSize[283 928]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: w283h425
+*ImageableArea w283h340/100mmx120mm: "0 0 283 340"
+*ImageableArea w283h481/100mmx170mm: "0 0 283 481"
+*ImageableArea w283h510/100mmx180mm: "0 0 283 510"
+*ImageableArea w283h566/100mmx200mm: "0 0 283 566"
+*ImageableArea w283h708/100mmx250mm: "0 0 283 708"
+*ImageableArea w88h14/1.25x0.25": "0 0 88 14"
+*ImageableArea w88h159/1.25x2.25": "0 0 88 159"
+*ImageableArea w105h14/1.50x0.25": "0 0 105 14"
+*ImageableArea w105h34/1.50x0.50": "0 0 105 34"
+*ImageableArea w105h68/1.50x1.00": "0 0 105 68"
+*ImageableArea w105h142/1.50x2.00": "0 0 105 142"
+*ImageableArea w142h23/2.00x0.37": "0 0 142 23"
+*ImageableArea w142h34/2.00x0.50": "0 0 142 34"
+*ImageableArea w142h68/2.00x1.00": "0 0 142 68"
+*ImageableArea w142h88/2.00x1.25": "0 0 142 88"
+*ImageableArea w142h142/2.00x2.00": "0 0 142 142"
+*ImageableArea w142h283/2.00x4.00": "0 0 142 283"
+*ImageableArea w142h391/2.00x5.50": "0 0 142 391"
+*ImageableArea w159h34/2.25x0.50": "0 0 159 34"
+*ImageableArea w159h88/2.25x1.25": "0 0 159 88"
+*ImageableArea w159h283/2.25x4.00": "0 0 159 283"
+*ImageableArea w159h391/2.25x5.50": "0 0 159 391"
+*ImageableArea w167h391/2.38x5.50": "0 0 167 391"
+*ImageableArea w178h68/2.50x1.00": "0 0 178 68"
+*ImageableArea w178h142/2.50x2.00": "0 0 178 142"
+*ImageableArea w195h88/2.75x1.25": "0 0 195 88"
+*ImageableArea w212h68/3.00x1.00": "0 0 212 68"
+*ImageableArea w212h88/3.00x1.25": "0 0 212 88"
+*ImageableArea w212h142/3.00x2.00": "0 0 212 142"
+*ImageableArea w212h212/3.00x3.00": "0 0 212 212"
+*ImageableArea w212h354/3.00x5.00": "0 0 212 354"
+*ImageableArea w232h142/3.25x2.00": "0 0 232 142"
+*ImageableArea w232h354/3.25x5.00": "0 0 232 354"
+*ImageableArea w232h391/3.25x5.50": "0 0 232 391"
+*ImageableArea w232h413/3.25x5.83": "0 0 232 413"
+*ImageableArea w232h558/3.25x7.83": "0 0 232 558"
+*ImageableArea w249h68/3.50x1.00": "0 0 249 68"
+*ImageableArea w283h68/4.00x1.00": "0 0 283 68"
+*ImageableArea w283h142/4.00x2.00": "0 0 283 142"
+*ImageableArea w283h178/4.00x2.50": "0 0 283 178"
+*ImageableArea w283h212/4.00x3.00": "0 0 283 212"
+*ImageableArea w283h283/4.00x4.00": "0 0 283 283"
+*ImageableArea w283h354/4.00x5.00": "0 0 283 354"
+*ImageableArea w283h425/4.00x6.00": "0 0 283 425"
+*ImageableArea w283h461/4.00x6.50": "0 0 283 461"
+*ImageableArea w283h928/4.00x13.00": "0 0 283 928"
+
+*DefaultPaperDimension: w283h425
+*PaperDimension w283h340/100mmx120mm: "283 340"
+*PaperDimension w283h481/100mmx170mm: "283 481"
+*PaperDimension w283h510/100mmx180mm: "283 510"
+*PaperDimension w283h566/100mmx200mm: "283 566"
+*PaperDimension w283h708/100mmx250mm: "283 708"
+*PaperDimension w88h14/1.25x0.25": "88 14"
+*PaperDimension w88h159/1.25x2.25": "88 159"
+*PaperDimension w105h14/1.50x0.25": "105 14"
+*PaperDimension w105h34/1.50x0.50": "105 34"
+*PaperDimension w105h68/1.50x1.00": "105 68"
+*PaperDimension w105h142/1.50x2.00": "105 142"
+*PaperDimension w142h23/2.00x0.37": "142 23"
+*PaperDimension w142h34/2.00x0.50": "142 34"
+*PaperDimension w142h68/2.00x1.00": "142 68"
+*PaperDimension w142h88/2.00x1.25": "142 88"
+*PaperDimension w142h142/2.00x2.00": "142 142"
+*PaperDimension w142h283/2.00x4.00": "142 283"
+*PaperDimension w142h391/2.00x5.50": "142 391"
+*PaperDimension w159h34/2.25x0.50": "159 34"
+*PaperDimension w159h88/2.25x1.25": "159 88"
+*PaperDimension w159h283/2.25x4.00": "159 283"
+*PaperDimension w159h391/2.25x5.50": "159 391"
+*PaperDimension w167h391/2.38x5.50": "167 391"
+*PaperDimension w178h68/2.50x1.00": "178 68"
+*PaperDimension w178h142/2.50x2.00": "178 142"
+*PaperDimension w195h88/2.75x1.25": "195 88"
+*PaperDimension w212h68/3.00x1.00": "212 68"
+*PaperDimension w212h88/3.00x1.25": "212 88"
+*PaperDimension w212h142/3.00x2.00": "212 142"
+*PaperDimension w212h212/3.00x3.00": "212 212"
+*PaperDimension w212h354/3.00x5.00": "212 354"
+*PaperDimension w232h142/3.25x2.00": "232 142"
+*PaperDimension w232h354/3.25x5.00": "232 354"
+*PaperDimension w232h391/3.25x5.50": "232 391"
+*PaperDimension w232h413/3.25x5.83": "232 413"
+*PaperDimension w232h558/3.25x7.83": "232 558"
+*PaperDimension w249h68/3.50x1.00": "249 68"
+*PaperDimension w283h68/4.00x1.00": "283 68"
+*PaperDimension w283h142/4.00x2.00": "283 142"
+*PaperDimension w283h178/4.00x2.50": "283 178"
+*PaperDimension w283h212/4.00x3.00": "283 212"
+*PaperDimension w283h283/4.00x4.00": "283 283"
+*PaperDimension w283h354/4.00x5.00": "283 354"
+*PaperDimension w283h425/4.00x6.00": "283 425"
+*PaperDimension w283h461/4.00x6.50": "283 461"
+*PaperDimension w283h928/4.00x13.00": "283 928"
+
+*MaxMediaWidth: "294"
+*MaxMediaHeight: "5670"
+*HWMargins: 0 0 0 0
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 36 294
+*ParamCustomPageSize Height: 2 points 36 5670
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 10 AnySetup *Resolution
+*DefaultResolution: 300dpi
+*Resolution 300dpi/300 dpi: "<</HWResolution[300 300]/cupsBitsPerColor 8/cupsColorSpace 0>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenGroup: PrinterSettings/Printer Settings
+*OpenUI *MediaTracking/Media Tracking: PickOne
+*OrderDependency: 20 AnySetup *MediaTracking
+*DefaultMediaTracking: Gap
+*MediaTracking Continuous/Continuous: ""
+*MediaTracking Gap/Gap: ""
+*MediaTracking BLine/Black Line: ""
+*CloseUI: *MediaTracking
+
+*OpenUI *GapHeight/Gap/Mark Height: PickOne
+*OrderDependency: 20 AnySetup *GapHeight
+*DefaultGapHeight: 3
+*GapHeight 0/0mm: ""
+*GapHeight 1/1mm: ""
+*GapHeight 2/2mm: ""
+*GapHeight 3/3mm: ""
+*GapHeight 4/4mm: ""
+*GapHeight 5/5mm: ""
+*GapHeight 6/6mm: ""
+*GapHeight 7/7mm: ""
+*GapHeight 8/8mm: ""
+*GapHeight 9/9mm: ""
+*GapHeight 10/10mm: ""
+*CloseUI: *GapHeight
+
+*OpenUI *GapOffset/Gap/Mark Offset: PickOne
+*OrderDependency: 20 AnySetup *GapOffset
+*DefaultGapOffset: 0
+*GapOffset 0/0mm: ""
+*GapOffset 1/1mm: ""
+*GapOffset 2/2mm: ""
+*GapOffset 3/3mm: ""
+*GapOffset 4/4mm: ""
+*GapOffset 5/5mm: ""
+*GapOffset 6/6mm: ""
+*GapOffset 7/7mm: ""
+*GapOffset 8/8mm: ""
+*GapOffset 9/9mm: ""
+*GapOffset 10/10mm: ""
+*CloseUI: *GapOffset
+
+*OpenUI *Darkness/Darkness: PickOne
+*OrderDependency: 20 AnySetup *Darkness
+*DefaultDarkness: 8
+*Darkness Default/Printer Default: ""
+*Darkness 0/0: ""
+*Darkness 1/1: ""
+*Darkness 2/2: ""
+*Darkness 3/3: ""
+*Darkness 4/4: ""
+*Darkness 5/5: ""
+*Darkness 6/6: ""
+*Darkness 7/7: ""
+*Darkness 8/8: ""
+*Darkness 9/9: ""
+*Darkness 10/10: ""
+*Darkness 11/11: ""
+*Darkness 12/12: ""
+*Darkness 13/13: ""
+*Darkness 14/14: ""
+*Darkness 15/15: ""
+*CloseUI: *Darkness
+
+*OpenUI *PrintSpeed/Print Speed: PickOne
+*OrderDependency: 20 AnySetup *PrintSpeed
+*DefaultPrintSpeed: 4
+*PrintSpeed Default/Printer Default: ""
+*PrintSpeed 2/2 inch/sec.: ""
+*PrintSpeed 3/3 inch/sec.: ""
+*PrintSpeed 4/4 inch/sec.: ""
+*PrintSpeed 5/5 inch/sec.: ""
+*PrintSpeed 6/6 inch/sec.: ""
+*PrintSpeed 7/7 inch/sec.: ""
+*PrintSpeed 8/8 inch/sec.: ""
+*CloseUI: *PrintSpeed
+
+*CloseGroup: PrinterSettings
+
+*OpenGroup: PageSet/Page Options
+*OpenUI *HorizontalOffset/Horizontal Offset: PickOne
+*OrderDependency: 130 AnySetup *HorizontalOffset
+*DefaultHorizontalOffset: 0
+*HorizontalOffset -20/-20mm: ""
+*HorizontalOffset -19/-19mm: ""
+*HorizontalOffset -18/-18mm: ""
+*HorizontalOffset -17/-17mm: ""
+*HorizontalOffset -16/-16mm: ""
+*HorizontalOffset -15/-15mm: ""
+*HorizontalOffset -14/-14mm: ""
+*HorizontalOffset -13/-13mm: ""
+*HorizontalOffset -12/-12mm: ""
+*HorizontalOffset -11/-11mm: ""
+*HorizontalOffset -10/-10mm: ""
+*HorizontalOffset -9/-9mm: ""
+*HorizontalOffset -8/-8mm: ""
+*HorizontalOffset -7/-7mm: ""
+*HorizontalOffset -6/-6mm: ""
+*HorizontalOffset -5/-5mm: ""
+*HorizontalOffset -4/-4mm: ""
+*HorizontalOffset -3/-3mm: ""
+*HorizontalOffset -2/-2mm: ""
+*HorizontalOffset -1/-1mm: ""
+*HorizontalOffset 0/0mm: ""
+*HorizontalOffset 1/1mm: ""
+*HorizontalOffset 2/2mm: ""
+*HorizontalOffset 3/3mm: ""
+*HorizontalOffset 4/4mm: ""
+*HorizontalOffset 5/5mm: ""
+*HorizontalOffset 6/6mm: ""
+*HorizontalOffset 7/7mm: ""
+*HorizontalOffset 8/8mm: ""
+*HorizontalOffset 9/9mm: ""
+*HorizontalOffset 10/10mm: ""
+*HorizontalOffset 11/11mm: ""
+*HorizontalOffset 12/12mm: ""
+*HorizontalOffset 13/13mm: ""
+*HorizontalOffset 14/14mm: ""
+*HorizontalOffset 15/15mm: ""
+*HorizontalOffset 16/16mm: ""
+*HorizontalOffset 17/17mm: ""
+*HorizontalOffset 18/18mm: ""
+*HorizontalOffset 19/19mm: ""
+*HorizontalOffset 20/20mm: ""
+*CloseUI: *HorizontalOffset
+
+*OpenUI *VerticalOffset/Vertical Offset: PickOne
+*OrderDependency: 130 AnySetup *VerticalOffset
+*DefaultVerticalOffset: 0
+*VerticalOffset -20/-20mm: ""
+*VerticalOffset -19/-19mm: ""
+*VerticalOffset -18/-18mm: ""
+*VerticalOffset -17/-17mm: ""
+*VerticalOffset -16/-16mm: ""
+*VerticalOffset -15/-15mm: ""
+*VerticalOffset -14/-14mm: ""
+*VerticalOffset -13/-13mm: ""
+*VerticalOffset -12/-12mm: ""
+*VerticalOffset -11/-11mm: ""
+*VerticalOffset -10/-10mm: ""
+*VerticalOffset -9/-9mm: ""
+*VerticalOffset -8/-8mm: ""
+*VerticalOffset -7/-7mm: ""
+*VerticalOffset -6/-6mm: ""
+*VerticalOffset -5/-5mm: ""
+*VerticalOffset -4/-4mm: ""
+*VerticalOffset -3/-3mm: ""
+*VerticalOffset -2/-2mm: ""
+*VerticalOffset -1/-1mm: ""
+*VerticalOffset 0/0mm: ""
+*VerticalOffset 1/1mm: ""
+*VerticalOffset 2/2mm: ""
+*VerticalOffset 3/3mm: ""
+*VerticalOffset 4/4mm: ""
+*VerticalOffset 5/5mm: ""
+*VerticalOffset 6/6mm: ""
+*VerticalOffset 7/7mm: ""
+*VerticalOffset 8/8mm: ""
+*VerticalOffset 9/9mm: ""
+*VerticalOffset 10/10mm: ""
+*VerticalOffset 11/11mm: ""
+*VerticalOffset 12/12mm: ""
+*VerticalOffset 13/13mm: ""
+*VerticalOffset 14/14mm: ""
+*VerticalOffset 15/15mm: ""
+*VerticalOffset 16/16mm: ""
+*VerticalOffset 17/17mm: ""
+*VerticalOffset 18/18mm: ""
+*VerticalOffset 19/19mm: ""
+*VerticalOffset 20/20mm: ""
+*CloseUI: *VerticalOffset
+
+*OpenUI *Rotate/Rotate: PickOne
+*OrderDependency: 160 AnySetup *Rotate
+*DefaultRotate: 0
+*Rotate 0/0: ""
+*Rotate 1/180: ""
+*Rotate 2/90: ""
+*Rotate 3/270: ""
+*CloseUI: *Rotate
+
+*CloseGroup: PageSet
+
+*DefaultFont: Courier
+*Font Courier: Standard "(1.05)" Standard ROM

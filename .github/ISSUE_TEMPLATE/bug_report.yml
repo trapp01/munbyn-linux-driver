@@ -1,0 +1,44 @@
+name: Bug report
+description: The driver does not install, does not print, or prints wrong
+labels: [bug]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Printer model
+      description: As printed on the label under the printer, e.g. ITPP941B
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distro, version and CPU
+      description: e.g. Ubuntu 24.04, amd64
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Driver version
+      description: The output of `dpkg -s munbyn-itpp941 | grep Version`, or the commit you built
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you printed, what came out, and what you expected. A photo of the label helps.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings
+      description: The output of `lpoptions -p Munbyn -l` (use your queue's name)
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: CUPS log
+      description: The job's lines from /var/log/cups/error_log. CONTRIBUTING.md shows how to get them.
+      render: text

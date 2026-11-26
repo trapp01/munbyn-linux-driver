@@ -1,0 +1,23 @@
+name: It works
+description: Tell us a printer and distro this driver prints on
+labels: [works]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Printer model
+      description: As printed on the label under the printer, e.g. ITPP941B
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distro, version and CPU
+      description: e.g. Ubuntu 24.04, amd64
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Label size, any setting you had to change, anything odd
